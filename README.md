@@ -5,9 +5,9 @@ This project demonstrates a complete MLOps workflow by fine-tuning a pre-trained
 ### Setup Instructions
 1. **Clone the repository and install dependencies:**
    ```bash
-   git clone <your-github-repo-url>
-   cd <your-repo-name>
-   pip install -r requirements.txt
+   git clone https://github.com/g25ait2122/MLOps-Assignment--2
+   cd MLOps-Assignment--2
+   pip3 install -r requirements.txt
    ```
 2. **Run on Kaggle (Recommended):**
    * Download the `.ipynb` notebook from this repository.
