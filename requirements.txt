@@ -1,0 +1,10 @@
+transformers
+huggingface-hub
+wandb
+torch
+scikit-learn
+pandas
+numpy
+matplotlib
+seaborn
+gdown
